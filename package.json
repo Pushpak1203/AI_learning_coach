@@ -1,0 +1,32 @@
+{
+  "name": "multi-agent-learning-system",
+  "version": "1.0.0",
+  "description": "AI-powered multi-agent adaptive tutoring and student behavior analysis system",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "live-server --port=3000 --open=index.html",
+    "dev": "live-server --port=3000 --open=index.html",
+    "serve": "npx http-server .",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "multi-agent-system",
+    "adaptive-learning",
+    "ai-tutor",
+    "education",
+    "learning-analytics",
+    "behavior-analysis",
+    "javascript",
+    "agentic-ai"
+  ],
+  "author": "Pushpak",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
